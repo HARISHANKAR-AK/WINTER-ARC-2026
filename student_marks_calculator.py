@@ -5,7 +5,6 @@ mark2 = float(input("Enter subject 2 marks: "))
 mark3 = float(input("Enter subject 3 marks: "))
 mark4 = float(input("Enter subject 4 marks: "))
 mark5 = float(input("Enter subject 5 marks: "))
-
 total = mark1 + mark2 + mark3 + mark4 + mark5
 
 average = total / 5
